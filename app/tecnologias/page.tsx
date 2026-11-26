@@ -1,6 +1,13 @@
 import React from 'react';
 import tecnologias from '@/app/data/tecnologias.json';
 
+interface TecnoInterface   {
+    "title": string,
+    "image": string,
+    "description": string,
+    "rating": number
+  }
+
 export default function Page() {
 
   const listaTecnologias = JSON.parse(JSON.stringify(tecnologias));
@@ -14,7 +21,7 @@ export default function Page() {
 
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
 
-        {listaTecnologias.map((tecnologia, index) => (
+        {listaTecnologias.map((tecnologia:TecnoInterface, index:number) => (
           <div
             key={index}
             className="bg-white rounded-lg shadow-md p-5 hover:shadow-lg transition"
