@@ -14,7 +14,9 @@ export default function page() {
   return (
     <div>
       <h2>Caracteristicas do React e Next.js</h2>
-      
+      {caracteristicas.map((caracteristica,i)=>{
+        return <li key={i}>{caracteristica}</li>
+      })}
     </div>
   )
 }

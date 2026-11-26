@@ -1,0 +1,86 @@
+[
+  {
+    "title": "HTML",
+    "image": "html.png",
+    "description": "Linguagem de marcação utilizada para estruturar páginas web.",
+    "rating": 1
+  },
+  {
+    "title": "CSS",
+    "image": "css.png",
+    "description": "Linguagem utilizada para definir o estilo e a apresentação de páginas web.",
+    "rating": 1
+  },
+  {
+    "title": "Tailwind CSS",
+    "image": "tailwindcss.png",
+    "description": "Framework CSS baseado em classes utilitárias para criar interfaces responsivas.",
+    "rating": 1
+  },
+  {
+    "title": "JavaScript",
+    "image": "javascript.png",
+    "description": "Linguagem de programação utilizada para adicionar interatividade e funcionalidades a páginas web.",
+    "rating": 1
+  },
+  {
+    "title": "TypeScript",
+    "image": "typescript.png",
+    "description": "Superset de JavaScript que adiciona tipagem estática ao desenvolvimento.",
+    "rating": 1
+  },
+  {
+    "title": "JSON",
+    "image": "json.png",
+    "description": "Formato leve de troca e armazenamento de dados estruturados.",
+    "rating": 1
+  },
+  {
+    "title": "API RESTful",
+    "image": "rest-api.png",
+    "description": "Estilo arquitetural que permite a comunicação entre aplicações através de HTTP.",
+    "rating": 1
+  },
+  {
+    "title": "Swagger",
+    "image": "swagger.png",
+    "description": "Ferramenta utilizada para documentar, visualizar e testar APIs.",
+    "rating": 1
+  },
+  {
+    "title": "GitHub",
+    "image": "github.png",
+    "description": "Plataforma de alojamento e gestão de repositórios Git e colaboração em projetos.",
+    "rating": 1
+  },
+  {
+    "title": "Codespaces",
+    "image": "codespaces.png",
+    "description": "Ambiente de desenvolvimento na cloud integrado com o GitHub.",
+    "rating": 1
+  },
+  {
+    "title": "GitHub Pages",
+    "image": "github-pages.png",
+    "description": "Serviço de alojamento de websites estáticos diretamente a partir de repositórios GitHub.",
+    "rating": 1
+  },
+  {
+    "title": "React.js",
+    "image": "react.png",
+    "description": "Biblioteca JavaScript utilizada para construir interfaces de utilizador através de componentes.",
+    "rating": 1
+  },
+  {
+    "title": "Next.js",
+    "image": "nextjs.png",
+    "description": "Framework React que permite desenvolver aplicações web com renderização no servidor e geração de páginas estáticas.",
+    "rating": 1
+  },
+  {
+    "title": "Vercel",
+    "image": "vercel.png",
+    "description": "Plataforma de deployment e alojamento de aplicações web, especialmente projetos frontend.",
+    "rating": 1
+  }
+]
