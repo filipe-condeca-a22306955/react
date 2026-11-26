@@ -5,8 +5,13 @@ import { useState, useEffect } from 'react'
 export default function ContadorPage() {
 
   const [count, setCount] = useState(() => {
+    let valorGuardado;
+    try {
+      valorGuardado=localStorage.getItem('count')
+    } catch (error) {
+      valorGuardado=0
+    }
 
-    const valorGuardado = localStorage.getItem('count')? localStorage.getItem('count') : '0'
     return Number(valorGuardado)
 })
 
@@ -25,7 +30,7 @@ export default function ContadorPage() {
 
   useEffect(() => {
     // // if (carregado) {
-      localStorage.setItem('count', count)
+      localStorage.setItem('count', String(count))
     // }
   }, [count])
 
