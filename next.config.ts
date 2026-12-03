@@ -15,6 +15,9 @@ const nextConfig: NextConfig = {
       },
     },
   },
+  images: {
+    domains: ['deisishop.pythonanywhere.com'],
+  },
 };
 
 export default nextConfig;
