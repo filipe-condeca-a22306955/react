@@ -16,7 +16,7 @@ const nextConfig: NextConfig = {
     },
   },
   images: {
-    domains: ['deisishop.pythonanywhere.com'],
+    domains: ['deisishop.pw.deisi.ulusofona.pt'],
   },
 };
 
